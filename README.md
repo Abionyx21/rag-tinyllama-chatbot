@@ -1,5 +1,7 @@
 # Local RAG Chatbot using TinyLlama
+## Demo
 
+![RAG Chatbot Demo](rag-chatbot-demo.png)
 A Retrieval-Augmented Generation (RAG) chatbot built using **TinyLlama, ChromaDB, and Streamlit** that retrieves relevant information from documents and generates contextual answers locally.
 
 ---
